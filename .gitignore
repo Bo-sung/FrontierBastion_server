@@ -1,0 +1,28 @@
+# Build outputs
+bin/
+obj/
+
+# IDE
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Local configuration and secrets
+.env
+.env.*
+appsettings.Local.json
+appsettings.*.Local.json
+secrets.json
+
+# Logs and temporary files
+*.log
+*.tmp
+TestResults/
+coverage/
+
+# OS
+Thumbs.db
+Desktop.ini
